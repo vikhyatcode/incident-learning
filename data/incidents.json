@@ -1,5 +1,43 @@
 [
   {
+    "id": "report:3fc67faed671041e1f41",
+    "title": "HashiCorp confirms Terraform cloud breach, suspends services",
+    "url": "https://www.bleepingcomputer.com/news/security/hashicorp-confirms-terraform-cloud-breach-suspends-services/",
+    "source_id": "bleepingcomputer",
+    "source_name": "BleepingComputer",
+    "type": "security",
+    "cause": "unknown",
+    "historical": false,
+    "incident_date": null,
+    "published_at": "2026-12-09T23:05:10Z",
+    "source_updated_at": null,
+    "status": "reported",
+    "summary": "Selected reporting from BleepingComputer: HashiCorp confirms Terraform cloud breach, suspends services.",
+    "impact": "The full scope is not independently established here. See the attributed feed extract and original report.",
+    "response": "Recovery or containment is not established by this feed extract. Consult the original report for updates.",
+    "what_happened": "BleepingComputer published this selected report. The attributed extracts below are the available evidence, not an independently verified investigation.",
+    "known_cause": "Not yet known in this library. A cause is not inferred from a headline or keyword. Check the linked source for confirmed findings.",
+    "lessons": [
+      "Map access to sensitive data, including backups and integration tokens. Minimize privileges and make unusual access observable.",
+      "Prepare a containment and credential-rotation checklist. A report of theft alone does not establish how access was obtained."
+    ],
+    "questions": [
+      "What evidence would confirm the scope of access rather than just the initial alert?",
+      "Which credentials and downstream systems would your containment plan need to examine?"
+    ],
+    "evidence": [
+      {
+        "at": "2026-12-09T23:05:10Z",
+        "text": "IBM subsidiary HashiCorp has suspended its HCP Terraform cloud services after discovering that attackers gained unauthorized access to the environment, as the company continues to investigate a security breach disclosed earlier this week...."
+      }
+    ],
+    "selection_reason": "Event headline plus a significant-impact keyword; automated candidate selection, not a verified severity rating.",
+    "explanation_note": "Automated detailed explanation unavailable: this entry uses feed evidence only. General lessons are study prompts, not findings about this incident.",
+    "first_seen": "2026-12-10T08:47:15Z",
+    "last_seen": "2026-12-10T08:47:15Z",
+    "revisions": []
+  },
+  {
     "id": "report:67eacec2ed8a17575902",
     "title": "ExtendThemes supply chain attack creates rogue WordPress admins",
     "url": "https://www.bleepingcomputer.com/news/security/extendthemes-supply-chain-attack-creates-rogue-wordpress-admins/",
@@ -122,7 +160,7 @@
     "selection_reason": "Provider classified impact as critical.",
     "explanation_note": "Automated detailed explanation unavailable: this entry uses feed evidence only. General lessons are study prompts, not findings about this incident.",
     "first_seen": "2026-12-08T08:41:37Z",
-    "last_seen": "2026-12-09T08:44:35Z",
+    "last_seen": "2026-12-10T08:47:15Z",
     "revisions": []
   },
   {
@@ -264,11 +302,11 @@
     "historical": false,
     "incident_date": "2026-12-03T11:29:40Z",
     "published_at": "2026-12-03T11:29:40Z",
-    "source_updated_at": "2026-12-03T11:57:59Z",
+    "source_updated_at": "2026-12-09T16:26:16Z",
     "status": "resolved",
     "summary": "GitHub Status reported a critical-impact service incident: Disruption with some GitHub services.",
     "impact": "We are investigating reports of degraded availability for Copilot AI Model Providers",
-    "response": "This incident has been resolved. Thank you for your patience and understanding as we addressed this issue. A detailed root cause analysis will be shared as soon as it is available.",
+    "response": "On December 3, 2026, from 11:13 to 11:56 UTC, an infrastructure issue caused elevated errors for the MAI Code 2 model in GitHub Copilot. About 32.4% of requests to the model failed during this period, with a peak of 59.0%. No other models were impacted and users could use alternate models or Fusion. We are improving how Copilot handles overload to reduce...",
     "what_happened": "GitHub Status published this selected service incident. The attributed extracts below are the available evidence, not an independently verified investigation.",
     "known_cause": "Not yet known in this library. A cause is not inferred from a headline or keyword. Check the linked source for confirmed findings.",
     "lessons": [
@@ -294,14 +332,40 @@
       },
       {
         "at": "2026-12-03T11:57:58Z",
-        "text": "This incident has been resolved. Thank you for your patience and understanding as we addressed this issue. A detailed root cause analysis will be shared as soon as it is available."
+        "text": "On December 3, 2026, from 11:13 to 11:56 UTC, an infrastructure issue caused elevated errors for the MAI Code 2 model in GitHub Copilot. About 32.4% of requests to the model failed during this period, with a peak of 59.0%. No other models were impacted and users could use alternate models or Fusion. We are improving how Copilot handles overload to reduce..."
       }
     ],
     "selection_reason": "Provider classified impact as critical.",
     "explanation_note": "Automated detailed explanation unavailable: this entry uses feed evidence only. General lessons are study prompts, not findings about this incident.",
     "first_seen": "2026-12-04T08:41:37Z",
-    "last_seen": "2026-12-09T08:44:35Z",
-    "revisions": []
+    "last_seen": "2026-12-10T08:47:15Z",
+    "revisions": [
+      {
+        "source_updated_at": "2026-12-03T11:57:59Z",
+        "title": "Disruption with some GitHub services",
+        "status": "resolved",
+        "impact": "We are investigating reports of degraded availability for Copilot AI Model Providers",
+        "response": "This incident has been resolved. Thank you for your patience and understanding as we addressed this issue. A detailed root cause analysis will be shared as soon as it is available.",
+        "evidence": [
+          {
+            "at": "2026-12-03T11:29:40Z",
+            "text": "We are investigating reports of degraded availability for Copilot AI Model Providers"
+          },
+          {
+            "at": "2026-12-03T11:53:53Z",
+            "text": "Error rates affecting MAI Code 2 have declined significantly and are now near normal. We\u2019re continuing to monitor for sustained recovery."
+          },
+          {
+            "at": "2026-12-03T11:56:03Z",
+            "text": "The degradation affecting Copilot AI Model Providers has been mitigated. We are monitoring to ensure stability."
+          },
+          {
+            "at": "2026-12-03T11:57:58Z",
+            "text": "This incident has been resolved. Thank you for your patience and understanding as we addressed this issue. A detailed root cause analysis will be shared as soon as it is available."
+          }
+        ]
+      }
+    ]
   },
   {
     "id": "report:81010b3b6959fe5ed86a",
@@ -464,7 +528,7 @@
     "selection_reason": "Provider classified impact as critical.",
     "explanation_note": "Automated detailed explanation unavailable: this entry uses feed evidence only. General lessons are study prompts, not findings about this incident.",
     "first_seen": "2026-12-03T08:50:34Z",
-    "last_seen": "2026-12-09T08:44:35Z",
+    "last_seen": "2026-12-10T08:47:15Z",
     "revisions": []
   },
   {
@@ -510,7 +574,7 @@
     "selection_reason": "Provider classified impact as major.",
     "explanation_note": "Automated detailed explanation unavailable: this entry uses feed evidence only. General lessons are study prompts, not findings about this incident.",
     "first_seen": "2026-12-02T08:49:43Z",
-    "last_seen": "2026-12-09T08:44:35Z",
+    "last_seen": "2026-12-10T08:47:15Z",
     "revisions": []
   },
   {
@@ -560,7 +624,7 @@
     "selection_reason": "Provider classified impact as major.",
     "explanation_note": "Automated detailed explanation unavailable: this entry uses feed evidence only. General lessons are study prompts, not findings about this incident.",
     "first_seen": "2026-12-02T08:49:43Z",
-    "last_seen": "2026-12-09T08:44:35Z",
+    "last_seen": "2026-12-10T08:47:15Z",
     "revisions": []
   },
   {
@@ -838,7 +902,7 @@
     "selection_reason": "Provider classified impact as critical.",
     "explanation_note": "Automated detailed explanation unavailable: this entry uses feed evidence only. General lessons are study prompts, not findings about this incident.",
     "first_seen": "2026-11-28T08:41:28Z",
-    "last_seen": "2026-12-09T08:44:35Z",
+    "last_seen": "2026-12-10T08:47:15Z",
     "revisions": [
       {
         "source_updated_at": "2026-11-28T08:33:41Z",
@@ -978,7 +1042,7 @@
     "selection_reason": "Provider classified impact as major.",
     "explanation_note": "Automated detailed explanation unavailable: this entry uses feed evidence only. General lessons are study prompts, not findings about this incident.",
     "first_seen": "2026-11-27T08:41:58Z",
-    "last_seen": "2026-12-09T08:44:35Z",
+    "last_seen": "2026-12-10T08:47:15Z",
     "revisions": []
   },
   {
@@ -1114,7 +1178,7 @@
     "selection_reason": "Provider classified impact as critical.",
     "explanation_note": "Automated detailed explanation unavailable: this entry uses feed evidence only. General lessons are study prompts, not findings about this incident.",
     "first_seen": "2026-11-26T08:42:18Z",
-    "last_seen": "2026-12-09T08:44:35Z",
+    "last_seen": "2026-12-10T08:47:15Z",
     "revisions": [
       {
         "source_updated_at": "2026-11-25T16:52:16Z",
@@ -1186,7 +1250,7 @@
     "selection_reason": "Provider classified impact as critical.",
     "explanation_note": "Automated detailed explanation unavailable: this entry uses feed evidence only. General lessons are study prompts, not findings about this incident.",
     "first_seen": "2026-11-25T08:41:59Z",
-    "last_seen": "2026-12-09T08:44:35Z",
+    "last_seen": "2026-12-10T08:47:15Z",
     "revisions": [
       {
         "source_updated_at": "2026-11-25T01:15:18Z",
@@ -1658,7 +1722,7 @@
     "selection_reason": "Provider classified impact as major.",
     "explanation_note": "Automated detailed explanation unavailable: this entry uses feed evidence only. General lessons are study prompts, not findings about this incident.",
     "first_seen": "2026-11-17T08:31:04Z",
-    "last_seen": "2026-12-09T08:44:35Z",
+    "last_seen": "2026-12-10T08:47:15Z",
     "revisions": [
       {
         "source_updated_at": "2026-11-13T18:29:31Z",
@@ -1822,7 +1886,7 @@
     "selection_reason": "Provider classified impact as critical.",
     "explanation_note": "Automated detailed explanation unavailable: this entry uses feed evidence only. General lessons are study prompts, not findings about this incident.",
     "first_seen": "2026-11-17T08:31:04Z",
-    "last_seen": "2026-12-09T08:44:35Z",
+    "last_seen": "2026-12-10T08:47:15Z",
     "revisions": [
       {
         "source_updated_at": "2026-11-11T21:21:39Z",
@@ -1898,7 +1962,7 @@
     "selection_reason": "Provider classified impact as critical.",
     "explanation_note": "Automated detailed explanation unavailable: this entry uses feed evidence only. General lessons are study prompts, not findings about this incident.",
     "first_seen": "2026-11-17T08:31:04Z",
-    "last_seen": "2026-12-09T08:44:35Z",
+    "last_seen": "2026-12-10T08:47:15Z",
     "revisions": []
   },
   {
@@ -1948,7 +2012,7 @@
     "selection_reason": "Provider classified impact as major.",
     "explanation_note": "Automated detailed explanation unavailable: this entry uses feed evidence only. General lessons are study prompts, not findings about this incident.",
     "first_seen": "2026-11-17T08:31:04Z",
-    "last_seen": "2026-12-09T08:44:35Z",
+    "last_seen": "2026-12-10T08:47:15Z",
     "revisions": [
       {
         "source_updated_at": "2026-11-10T00:05:52Z",
@@ -2024,7 +2088,7 @@
     "selection_reason": "Provider classified impact as critical.",
     "explanation_note": "Automated detailed explanation unavailable: this entry uses feed evidence only. General lessons are study prompts, not findings about this incident.",
     "first_seen": "2026-11-17T08:31:04Z",
-    "last_seen": "2026-12-09T08:44:35Z",
+    "last_seen": "2026-12-10T08:47:15Z",
     "revisions": []
   },
   {
@@ -2074,7 +2138,7 @@
     "selection_reason": "Provider classified impact as major.",
     "explanation_note": "Automated detailed explanation unavailable: this entry uses feed evidence only. General lessons are study prompts, not findings about this incident.",
     "first_seen": "2026-11-17T08:31:04Z",
-    "last_seen": "2026-12-09T08:44:35Z",
+    "last_seen": "2026-12-10T08:47:15Z",
     "revisions": []
   },
   {
@@ -2124,7 +2188,7 @@
     "selection_reason": "Provider classified impact as major.",
     "explanation_note": "Automated detailed explanation unavailable: this entry uses feed evidence only. General lessons are study prompts, not findings about this incident.",
     "first_seen": "2026-11-17T08:31:04Z",
-    "last_seen": "2026-12-09T08:44:35Z",
+    "last_seen": "2026-12-10T08:47:15Z",
     "revisions": []
   },
   {
@@ -2174,7 +2238,7 @@
     "selection_reason": "Provider classified impact as major.",
     "explanation_note": "Automated detailed explanation unavailable: this entry uses feed evidence only. General lessons are study prompts, not findings about this incident.",
     "first_seen": "2026-11-17T08:31:04Z",
-    "last_seen": "2026-12-09T08:44:35Z",
+    "last_seen": "2026-12-10T08:47:15Z",
     "revisions": []
   },
   {
@@ -2224,7 +2288,7 @@
     "selection_reason": "Provider classified impact as major.",
     "explanation_note": "Automated detailed explanation unavailable: this entry uses feed evidence only. General lessons are study prompts, not findings about this incident.",
     "first_seen": "2026-11-17T08:31:04Z",
-    "last_seen": "2026-12-09T08:44:35Z",
+    "last_seen": "2026-12-10T08:47:15Z",
     "revisions": []
   },
   {
@@ -2274,7 +2338,7 @@
     "selection_reason": "Provider classified impact as major.",
     "explanation_note": "Automated detailed explanation unavailable: this entry uses feed evidence only. General lessons are study prompts, not findings about this incident.",
     "first_seen": "2026-11-17T08:31:04Z",
-    "last_seen": "2026-12-09T08:44:35Z",
+    "last_seen": "2026-12-10T08:47:15Z",
     "revisions": []
   },
   {
@@ -2324,7 +2388,7 @@
     "selection_reason": "Provider classified impact as critical.",
     "explanation_note": "Automated detailed explanation unavailable: this entry uses feed evidence only. General lessons are study prompts, not findings about this incident.",
     "first_seen": "2026-11-17T08:31:04Z",
-    "last_seen": "2026-12-09T08:44:35Z",
+    "last_seen": "2026-12-10T08:47:15Z",
     "revisions": [
       {
         "source_updated_at": "2026-10-30T15:02:51Z",
@@ -2400,7 +2464,7 @@
     "selection_reason": "Provider classified impact as critical.",
     "explanation_note": "Automated detailed explanation unavailable: this entry uses feed evidence only. General lessons are study prompts, not findings about this incident.",
     "first_seen": "2026-11-17T08:31:04Z",
-    "last_seen": "2026-12-09T08:44:35Z",
+    "last_seen": "2026-12-10T08:47:15Z",
     "revisions": []
   },
   {

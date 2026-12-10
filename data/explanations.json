@@ -181,7 +181,7 @@
       "fingerprint": "b56645a92925ac455cc8a2d93e2e091abfa3f209537dc69a5af156bb2b5cb559",
       "source_hash": "dc1947f57ad3f8357826e79fc762889c4557f811bf0cb50f5836a2f8b154b4a8",
       "explanation_revision": "d819b1aaedf8dc5d7cf150d59e625b244609b55f797de7754b74c88b65791bd5",
-      "checked_at": "2026-12-09T08:44:36Z",
+      "checked_at": "2026-12-10T08:47:15Z",
       "explanation": {
         "summary": "The Hacker News reports an FBI account of cryptocurrency theft through impersonated video meetings and fake technical fixes. The trust boundary failed when a convincing meeting became a reason to run untrusted software, not merely when a fake face appeared.",
         "what_happened": {
@@ -223,14 +223,14 @@
     }
   },
   "health": {
-    "checked_at": "2026-12-09T08:44:36Z",
+    "checked_at": "2026-12-10T08:47:15Z",
     "status": "partial",
     "attempted": 5,
     "explained": 2,
     "pending": 4,
-    "total": 53,
+    "total": 54,
     "timelines": 25,
-    "unreviewed": 22
+    "unreviewed": 23
   },
   "errors": {
     "report:b6e25351df538f83532c": "ValueError: Source article changed since review; explanation needs re-review.",
