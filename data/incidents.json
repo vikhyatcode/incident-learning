@@ -110,7 +110,7 @@
     "selection_reason": "Event headline plus a significant-impact keyword; automated candidate selection, not a verified severity rating.",
     "explanation_note": "Automated detailed explanation unavailable: this entry uses feed evidence only. General lessons are study prompts, not findings about this incident.",
     "first_seen": "2026-12-12T08:43:39Z",
-    "last_seen": "2026-12-14T08:47:08Z",
+    "last_seen": "2026-12-15T08:46:52Z",
     "revisions": []
   },
   {
@@ -160,7 +160,7 @@
     "selection_reason": "Provider classified impact as critical.",
     "explanation_note": "Automated detailed explanation unavailable: this entry uses feed evidence only. General lessons are study prompts, not findings about this incident.",
     "first_seen": "2026-12-11T08:45:09Z",
-    "last_seen": "2026-12-14T08:47:08Z",
+    "last_seen": "2026-12-15T08:46:52Z",
     "revisions": [
       {
         "source_updated_at": "2026-12-10T17:32:26Z",
@@ -350,7 +350,7 @@
     "selection_reason": "Provider classified impact as critical.",
     "explanation_note": "Automated detailed explanation unavailable: this entry uses feed evidence only. General lessons are study prompts, not findings about this incident.",
     "first_seen": "2026-12-08T08:41:37Z",
-    "last_seen": "2026-12-14T08:47:08Z",
+    "last_seen": "2026-12-15T08:46:52Z",
     "revisions": [
       {
         "source_updated_at": "2026-12-07T20:09:21Z",
@@ -554,7 +554,7 @@
     "selection_reason": "Provider classified impact as critical.",
     "explanation_note": "Automated detailed explanation unavailable: this entry uses feed evidence only. General lessons are study prompts, not findings about this incident.",
     "first_seen": "2026-12-04T08:41:37Z",
-    "last_seen": "2026-12-14T08:47:08Z",
+    "last_seen": "2026-12-15T08:46:52Z",
     "revisions": [
       {
         "source_updated_at": "2026-12-03T11:57:59Z",
@@ -744,7 +744,7 @@
     "selection_reason": "Provider classified impact as critical.",
     "explanation_note": "Automated detailed explanation unavailable: this entry uses feed evidence only. General lessons are study prompts, not findings about this incident.",
     "first_seen": "2026-12-03T08:50:34Z",
-    "last_seen": "2026-12-14T08:47:08Z",
+    "last_seen": "2026-12-15T08:46:52Z",
     "revisions": [
       {
         "source_updated_at": "2026-12-02T20:51:24Z",
@@ -816,7 +816,7 @@
     "selection_reason": "Provider classified impact as major.",
     "explanation_note": "Automated detailed explanation unavailable: this entry uses feed evidence only. General lessons are study prompts, not findings about this incident.",
     "first_seen": "2026-12-02T08:49:43Z",
-    "last_seen": "2026-12-14T08:47:08Z",
+    "last_seen": "2026-12-15T08:46:52Z",
     "revisions": []
   },
   {
@@ -830,20 +830,20 @@
     "historical": false,
     "incident_date": "2026-12-01T21:27:08Z",
     "published_at": "2026-12-01T21:27:08Z",
-    "source_updated_at": "2026-12-01T23:12:41Z",
+    "source_updated_at": "2026-12-14T16:51:53Z",
     "status": "resolved",
     "summary": "GitHub Status reported a major-impact service incident: Increased latency for GitHub notifications.",
     "impact": "We are investigating reports of impacted performance for some GitHub services.",
-    "response": "This incident has been resolved. Thank you for your patience and understanding as we addressed this issue. A detailed root cause analysis will be shared as soon as it is available.",
+    "response": "On December 1, 2026, between 19:45 and 23:15 UTC, notifications on GitHub were delayed. At the peak, the median delivery delay was about 44 minutes. During the worst part of the incident, about 24% of notifications were delivered within 10 minutes. The delays happened because a database cluster that stores notification subscription data ran out of available...",
     "what_happened": "GitHub Status published this selected service incident. The attributed extracts below are the available evidence, not an independently verified investigation.",
     "known_cause": "Not yet known in this library. A cause is not inferred from a headline or keyword. Check the linked source for confirmed findings.",
     "lessons": [
-      "Map user-visible dependencies and test partial failure, not just complete downtime. Separate detection, mitigation, and full recovery.",
-      "Practice a rollback or isolation decision using an external health signal. Do not assume the provider's recovery means your own backlog has cleared."
+      "Draw the write path and the failover path separately. A healthy replica is not proof that an application can use the new topology.",
+      "Practice restoring data and reconciling divergent writes; measure recovery under realistic bandwidth and load."
     ],
     "questions": [
-      "What user-visible signal would alert you before support tickets arrive?",
-      "How would you keep serving a useful degraded experience while a dependency recovers?"
+      "Which data-integrity invariant would you refuse to break to restore availability?",
+      "How would you verify that a recovered replica contains every acknowledged write?"
     ],
     "evidence": [
       {
@@ -860,14 +860,40 @@
       },
       {
         "at": "2026-12-01T23:12:41Z",
-        "text": "This incident has been resolved. Thank you for your patience and understanding as we addressed this issue. A detailed root cause analysis will be shared as soon as it is available."
+        "text": "On December 1, 2026, between 19:45 and 23:15 UTC, notifications on GitHub were delayed. At the peak, the median delivery delay was about 44 minutes. During the worst part of the incident, about 24% of notifications were delivered within 10 minutes. The delays happened because a database cluster that stores notification subscription data ran out of available..."
       }
     ],
     "selection_reason": "Provider classified impact as major.",
     "explanation_note": "Automated detailed explanation unavailable: this entry uses feed evidence only. General lessons are study prompts, not findings about this incident.",
     "first_seen": "2026-12-02T08:49:43Z",
-    "last_seen": "2026-12-14T08:47:08Z",
-    "revisions": []
+    "last_seen": "2026-12-15T08:46:52Z",
+    "revisions": [
+      {
+        "source_updated_at": "2026-12-01T23:12:41Z",
+        "title": "Increased latency for GitHub notifications",
+        "status": "resolved",
+        "impact": "We are investigating reports of impacted performance for some GitHub services.",
+        "response": "This incident has been resolved. Thank you for your patience and understanding as we addressed this issue. A detailed root cause analysis will be shared as soon as it is available.",
+        "evidence": [
+          {
+            "at": "2026-12-01T21:27:08Z",
+            "text": "We are investigating reports of impacted performance for some GitHub services."
+          },
+          {
+            "at": "2026-12-01T22:51:24Z",
+            "text": "We identified the source of increased GitHub notifications latency and are implementing a mitigation. We will provide another update as more progress is available."
+          },
+          {
+            "at": "2026-12-01T23:12:34Z",
+            "text": "The issue causing increased latency for GitHub notifications has been resolved, and service has returned to normal."
+          },
+          {
+            "at": "2026-12-01T23:12:41Z",
+            "text": "This incident has been resolved. Thank you for your patience and understanding as we addressed this issue. A detailed root cause analysis will be shared as soon as it is available."
+          }
+        ]
+      }
+    ]
   },
   {
     "id": "report:65ee5a5b0935ecf9931f",
@@ -1420,7 +1446,7 @@
     "selection_reason": "Provider classified impact as critical.",
     "explanation_note": "Automated detailed explanation unavailable: this entry uses feed evidence only. General lessons are study prompts, not findings about this incident.",
     "first_seen": "2026-11-26T08:42:18Z",
-    "last_seen": "2026-12-14T08:47:08Z",
+    "last_seen": "2026-12-15T08:46:52Z",
     "revisions": [
       {
         "source_updated_at": "2026-11-25T16:52:16Z",
@@ -1492,7 +1518,7 @@
     "selection_reason": "Provider classified impact as critical.",
     "explanation_note": "Automated detailed explanation unavailable: this entry uses feed evidence only. General lessons are study prompts, not findings about this incident.",
     "first_seen": "2026-11-25T08:41:59Z",
-    "last_seen": "2026-12-14T08:47:08Z",
+    "last_seen": "2026-12-15T08:46:52Z",
     "revisions": [
       {
         "source_updated_at": "2026-11-25T01:15:18Z",
@@ -1964,7 +1990,7 @@
     "selection_reason": "Provider classified impact as major.",
     "explanation_note": "Automated detailed explanation unavailable: this entry uses feed evidence only. General lessons are study prompts, not findings about this incident.",
     "first_seen": "2026-11-17T08:31:04Z",
-    "last_seen": "2026-12-14T08:47:08Z",
+    "last_seen": "2026-12-15T08:46:52Z",
     "revisions": [
       {
         "source_updated_at": "2026-11-13T18:29:31Z",
@@ -2128,7 +2154,7 @@
     "selection_reason": "Provider classified impact as critical.",
     "explanation_note": "Automated detailed explanation unavailable: this entry uses feed evidence only. General lessons are study prompts, not findings about this incident.",
     "first_seen": "2026-11-17T08:31:04Z",
-    "last_seen": "2026-12-14T08:47:08Z",
+    "last_seen": "2026-12-15T08:46:52Z",
     "revisions": [
       {
         "source_updated_at": "2026-11-11T21:21:39Z",
@@ -2204,7 +2230,7 @@
     "selection_reason": "Provider classified impact as critical.",
     "explanation_note": "Automated detailed explanation unavailable: this entry uses feed evidence only. General lessons are study prompts, not findings about this incident.",
     "first_seen": "2026-11-17T08:31:04Z",
-    "last_seen": "2026-12-14T08:47:08Z",
+    "last_seen": "2026-12-15T08:46:52Z",
     "revisions": []
   },
   {
@@ -2254,7 +2280,7 @@
     "selection_reason": "Provider classified impact as major.",
     "explanation_note": "Automated detailed explanation unavailable: this entry uses feed evidence only. General lessons are study prompts, not findings about this incident.",
     "first_seen": "2026-11-17T08:31:04Z",
-    "last_seen": "2026-12-14T08:47:08Z",
+    "last_seen": "2026-12-15T08:46:52Z",
     "revisions": [
       {
         "source_updated_at": "2026-11-10T00:05:52Z",
@@ -2330,7 +2356,7 @@
     "selection_reason": "Provider classified impact as critical.",
     "explanation_note": "Automated detailed explanation unavailable: this entry uses feed evidence only. General lessons are study prompts, not findings about this incident.",
     "first_seen": "2026-11-17T08:31:04Z",
-    "last_seen": "2026-12-14T08:47:08Z",
+    "last_seen": "2026-12-15T08:46:52Z",
     "revisions": []
   },
   {
@@ -2380,7 +2406,7 @@
     "selection_reason": "Provider classified impact as major.",
     "explanation_note": "Automated detailed explanation unavailable: this entry uses feed evidence only. General lessons are study prompts, not findings about this incident.",
     "first_seen": "2026-11-17T08:31:04Z",
-    "last_seen": "2026-12-14T08:47:08Z",
+    "last_seen": "2026-12-15T08:46:52Z",
     "revisions": []
   },
   {
@@ -2430,7 +2456,7 @@
     "selection_reason": "Provider classified impact as major.",
     "explanation_note": "Automated detailed explanation unavailable: this entry uses feed evidence only. General lessons are study prompts, not findings about this incident.",
     "first_seen": "2026-11-17T08:31:04Z",
-    "last_seen": "2026-12-14T08:47:08Z",
+    "last_seen": "2026-12-15T08:46:52Z",
     "revisions": []
   },
   {
@@ -2480,7 +2506,7 @@
     "selection_reason": "Provider classified impact as major.",
     "explanation_note": "Automated detailed explanation unavailable: this entry uses feed evidence only. General lessons are study prompts, not findings about this incident.",
     "first_seen": "2026-11-17T08:31:04Z",
-    "last_seen": "2026-12-14T08:47:08Z",
+    "last_seen": "2026-12-15T08:46:52Z",
     "revisions": []
   },
   {
@@ -2530,7 +2556,7 @@
     "selection_reason": "Provider classified impact as major.",
     "explanation_note": "Automated detailed explanation unavailable: this entry uses feed evidence only. General lessons are study prompts, not findings about this incident.",
     "first_seen": "2026-11-17T08:31:04Z",
-    "last_seen": "2026-12-14T08:47:08Z",
+    "last_seen": "2026-12-15T08:46:52Z",
     "revisions": []
   },
   {
@@ -2580,7 +2606,7 @@
     "selection_reason": "Provider classified impact as major.",
     "explanation_note": "Automated detailed explanation unavailable: this entry uses feed evidence only. General lessons are study prompts, not findings about this incident.",
     "first_seen": "2026-11-17T08:31:04Z",
-    "last_seen": "2026-12-14T08:47:08Z",
+    "last_seen": "2026-12-15T08:46:52Z",
     "revisions": []
   },
   {
@@ -2630,7 +2656,7 @@
     "selection_reason": "Provider classified impact as critical.",
     "explanation_note": "Automated detailed explanation unavailable: this entry uses feed evidence only. General lessons are study prompts, not findings about this incident.",
     "first_seen": "2026-11-17T08:31:04Z",
-    "last_seen": "2026-12-14T08:47:08Z",
+    "last_seen": "2026-12-15T08:46:52Z",
     "revisions": [
       {
         "source_updated_at": "2026-10-30T15:02:51Z",
@@ -2706,7 +2732,7 @@
     "selection_reason": "Provider classified impact as critical.",
     "explanation_note": "Automated detailed explanation unavailable: this entry uses feed evidence only. General lessons are study prompts, not findings about this incident.",
     "first_seen": "2026-11-17T08:31:04Z",
-    "last_seen": "2026-12-14T08:47:08Z",
+    "last_seen": "2026-12-15T08:46:52Z",
     "revisions": []
   },
   {
