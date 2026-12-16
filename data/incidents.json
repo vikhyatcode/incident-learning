@@ -1,5 +1,157 @@
 [
   {
+    "id": "report:1eb1a0c9f2bbd2e9a92d",
+    "title": "Hackers breach Redsys payment gateway, 500,000 credit cards exposed",
+    "url": "https://www.bleepingcomputer.com/news/security/hackers-breach-redsys-payment-gateway-500-000-credit-cards-exposed/",
+    "source_id": "bleepingcomputer",
+    "source_name": "BleepingComputer",
+    "type": "security",
+    "cause": "unknown",
+    "historical": false,
+    "incident_date": null,
+    "published_at": "2026-12-15T20:53:52Z",
+    "source_updated_at": null,
+    "status": "reported",
+    "summary": "Selected reporting from BleepingComputer: Hackers breach Redsys payment gateway, 500,000 credit cards exposed.",
+    "impact": "The full scope is not independently established here. See the attributed feed extract and original report.",
+    "response": "Recovery or containment is not established by this feed extract. Consult the original report for updates.",
+    "what_happened": "BleepingComputer published this selected report. The attributed extracts below are the available evidence, not an independently verified investigation.",
+    "known_cause": "Not yet known in this library. A cause is not inferred from a headline or keyword. Check the linked source for confirmed findings.",
+    "lessons": [
+      "Map access to sensitive data, including backups and integration tokens. Minimize privileges and make unusual access observable.",
+      "Prepare a containment and credential-rotation checklist. A report of theft alone does not establish how access was obtained."
+    ],
+    "questions": [
+      "What evidence would confirm the scope of access rather than just the initial alert?",
+      "Which credentials and downstream systems would your containment plan need to examine?"
+    ],
+    "evidence": [
+      {
+        "at": "2026-12-15T20:53:52Z",
+        "text": "Spanish payment processor Redsys disclosed that attackers breached part of its e-commerce payment gateway, reportedly exposing data for 500,000 payment cards. [...]"
+      }
+    ],
+    "selection_reason": "Event headline plus a significant-impact keyword; automated candidate selection, not a verified severity rating.",
+    "explanation_note": "Automated detailed explanation unavailable: this entry uses feed evidence only. General lessons are study prompts, not findings about this incident.",
+    "first_seen": "2026-12-16T08:41:39Z",
+    "last_seen": "2026-12-16T08:41:39Z",
+    "revisions": []
+  },
+  {
+    "id": "report:d7f0924d219c0d15cb9b",
+    "title": "AI-powered attack hijacked DEUTZ SerDia updates to push infostealer",
+    "url": "https://www.bleepingcomputer.com/news/security/ai-powered-attack-hijacked-deutz-serdia-updates-to-push-infostealer/",
+    "source_id": "bleepingcomputer",
+    "source_name": "BleepingComputer",
+    "type": "security",
+    "cause": "unknown",
+    "historical": false,
+    "incident_date": null,
+    "published_at": "2026-12-15T20:00:03Z",
+    "source_updated_at": null,
+    "status": "reported",
+    "summary": "Selected reporting from BleepingComputer: AI-powered attack hijacked DEUTZ SerDia updates to push infostealer.",
+    "impact": "The full scope is not independently established here. See the attributed feed extract and original report.",
+    "response": "Recovery or containment is not established by this feed extract. Consult the original report for updates.",
+    "what_happened": "BleepingComputer published this selected report. The attributed extracts below are the available evidence, not an independently verified investigation.",
+    "known_cause": "Not yet known in this library. A cause is not inferred from a headline or keyword. Check the linked source for confirmed findings.",
+    "lessons": [
+      "Map third-party code and credentials that cross your trust boundary; constrain what each dependency can access.",
+      "Practice revoking compromised integrations and preserving evidence before restoring trust. These are review ideas, not a reconstruction of this attack."
+    ],
+    "questions": [
+      "Which external dependency can execute code in your users' browsers or production systems?",
+      "Can you disable that dependency without losing your ability to investigate?"
+    ],
+    "evidence": [
+      {
+        "at": "2026-12-15T20:00:03Z",
+        "text": "Hundreds of organizations have been affected by a supply-chain attack that compromised the update infrastructure for SerDia, software used to diagnose DEUTZ engines, and delivered information-stealing malware. [...]"
+      }
+    ],
+    "selection_reason": "Event headline plus a significant-impact keyword; automated candidate selection, not a verified severity rating.",
+    "explanation_note": "Automated detailed explanation unavailable: this entry uses feed evidence only. General lessons are study prompts, not findings about this incident.",
+    "first_seen": "2026-12-16T08:41:39Z",
+    "last_seen": "2026-12-16T08:41:39Z",
+    "revisions": []
+  },
+  {
+    "id": "report:4697d64897f313bef5b5",
+    "title": "Bex Supply Chain Attack Dumps Production Secrets Into Public GitHub Actions Logs",
+    "url": "https://thehackernews.com/2026/12/bex-supply-chain-attack-dumps.html",
+    "source_id": "hackernews",
+    "source_name": "The Hacker News",
+    "type": "security",
+    "cause": "unknown",
+    "historical": false,
+    "incident_date": null,
+    "published_at": "2026-12-15T16:22:43Z",
+    "source_updated_at": null,
+    "status": "reported",
+    "summary": "Selected reporting from The Hacker News: Bex Supply Chain Attack Dumps Production Secrets Into Public GitHub Actions Logs.",
+    "impact": "The full scope is not independently established here. See the attributed feed extract and original report.",
+    "response": "Recovery or containment is not established by this feed extract. Consult the original report for updates.",
+    "what_happened": "The Hacker News published this selected report. The attributed extracts below are the available evidence, not an independently verified investigation.",
+    "known_cause": "Not yet known in this library. A cause is not inferred from a headline or keyword. Check the linked source for confirmed findings.",
+    "lessons": [
+      "Map third-party code and credentials that cross your trust boundary; constrain what each dependency can access.",
+      "Practice revoking compromised integrations and preserving evidence before restoring trust. These are review ideas, not a reconstruction of this attack."
+    ],
+    "questions": [
+      "Which external dependency can execute code in your users' browsers or production systems?",
+      "Can you disable that dependency without losing your ability to investigate?"
+    ],
+    "evidence": [
+      {
+        "at": "2026-12-15T16:22:43Z",
+        "text": "Cybersecurity researchers have identified a software supply chain attack targeting the \"bex-co/bex\" repository to exfiltrate secrets through GitHub Actions build logs. The malicious commits made to the repository \"plant..."
+      }
+    ],
+    "selection_reason": "Event headline plus a significant-impact keyword; automated candidate selection, not a verified severity rating.",
+    "explanation_note": "Automated detailed explanation unavailable: this entry uses feed evidence only. General lessons are study prompts, not findings about this incident.",
+    "first_seen": "2026-12-16T08:41:39Z",
+    "last_seen": "2026-12-16T08:41:39Z",
+    "revisions": []
+  },
+  {
+    "id": "report:14a6436aaf2efbe57532",
+    "title": "Trend Micro discloses data breach after NemesIIS attacks",
+    "url": "https://www.bleepingcomputer.com/news/security/trend-micro-discloses-data-breach-after-nemesiis-attacks/",
+    "source_id": "bleepingcomputer",
+    "source_name": "BleepingComputer",
+    "type": "security",
+    "cause": "unknown",
+    "historical": false,
+    "incident_date": null,
+    "published_at": "2026-12-15T16:00:30Z",
+    "source_updated_at": null,
+    "status": "reported",
+    "summary": "Selected reporting from BleepingComputer: Trend Micro discloses data breach after NemesIIS attacks.",
+    "impact": "The full scope is not independently established here. See the attributed feed extract and original report.",
+    "response": "Recovery or containment is not established by this feed extract. Consult the original report for updates.",
+    "what_happened": "BleepingComputer published this selected report. The attributed extracts below are the available evidence, not an independently verified investigation.",
+    "known_cause": "Not yet known in this library. A cause is not inferred from a headline or keyword. Check the linked source for confirmed findings.",
+    "lessons": [
+      "Map access to sensitive data, including backups and integration tokens. Minimize privileges and make unusual access observable.",
+      "Prepare a containment and credential-rotation checklist. A report of theft alone does not establish how access was obtained."
+    ],
+    "questions": [
+      "What evidence would confirm the scope of access rather than just the initial alert?",
+      "Which credentials and downstream systems would your containment plan need to examine?"
+    ],
+    "evidence": [
+      {
+        "at": "2026-12-15T16:00:30Z",
+        "text": "Cybersecurity company Trend Micro warns it suffered a data breach after threat actors exploited the widely targeted Microsoft IIS NemesIIS vulnerability to steal customer information, including partner portal credentials. [...]"
+      }
+    ],
+    "selection_reason": "Event headline plus a significant-impact keyword; automated candidate selection, not a verified severity rating.",
+    "explanation_note": "Automated detailed explanation unavailable: this entry uses feed evidence only. General lessons are study prompts, not findings about this incident.",
+    "first_seen": "2026-12-16T08:41:39Z",
+    "last_seen": "2026-12-16T08:41:39Z",
+    "revisions": []
+  },
+  {
     "id": "report:1b26112c146fc375fa5d",
     "title": "Ryanair data breach at payment provider impacts 500,000 passengers",
     "url": "https://www.bleepingcomputer.com/news/security/ryanair-data-breach-at-payment-provider-impacts-500-000-passengers/",
@@ -110,7 +262,7 @@
     "selection_reason": "Event headline plus a significant-impact keyword; automated candidate selection, not a verified severity rating.",
     "explanation_note": "Automated detailed explanation unavailable: this entry uses feed evidence only. General lessons are study prompts, not findings about this incident.",
     "first_seen": "2026-12-12T08:43:39Z",
-    "last_seen": "2026-12-15T08:46:52Z",
+    "last_seen": "2026-12-16T08:41:39Z",
     "revisions": []
   },
   {
@@ -160,7 +312,7 @@
     "selection_reason": "Provider classified impact as critical.",
     "explanation_note": "Automated detailed explanation unavailable: this entry uses feed evidence only. General lessons are study prompts, not findings about this incident.",
     "first_seen": "2026-12-11T08:45:09Z",
-    "last_seen": "2026-12-15T08:46:52Z",
+    "last_seen": "2026-12-16T08:41:39Z",
     "revisions": [
       {
         "source_updated_at": "2026-12-10T17:32:26Z",
@@ -350,7 +502,7 @@
     "selection_reason": "Provider classified impact as critical.",
     "explanation_note": "Automated detailed explanation unavailable: this entry uses feed evidence only. General lessons are study prompts, not findings about this incident.",
     "first_seen": "2026-12-08T08:41:37Z",
-    "last_seen": "2026-12-15T08:46:52Z",
+    "last_seen": "2026-12-16T08:41:39Z",
     "revisions": [
       {
         "source_updated_at": "2026-12-07T20:09:21Z",
@@ -554,7 +706,7 @@
     "selection_reason": "Provider classified impact as critical.",
     "explanation_note": "Automated detailed explanation unavailable: this entry uses feed evidence only. General lessons are study prompts, not findings about this incident.",
     "first_seen": "2026-12-04T08:41:37Z",
-    "last_seen": "2026-12-15T08:46:52Z",
+    "last_seen": "2026-12-16T08:41:39Z",
     "revisions": [
       {
         "source_updated_at": "2026-12-03T11:57:59Z",
@@ -744,7 +896,7 @@
     "selection_reason": "Provider classified impact as critical.",
     "explanation_note": "Automated detailed explanation unavailable: this entry uses feed evidence only. General lessons are study prompts, not findings about this incident.",
     "first_seen": "2026-12-03T08:50:34Z",
-    "last_seen": "2026-12-15T08:46:52Z",
+    "last_seen": "2026-12-16T08:41:39Z",
     "revisions": [
       {
         "source_updated_at": "2026-12-02T20:51:24Z",
@@ -816,7 +968,7 @@
     "selection_reason": "Provider classified impact as major.",
     "explanation_note": "Automated detailed explanation unavailable: this entry uses feed evidence only. General lessons are study prompts, not findings about this incident.",
     "first_seen": "2026-12-02T08:49:43Z",
-    "last_seen": "2026-12-15T08:46:52Z",
+    "last_seen": "2026-12-16T08:41:39Z",
     "revisions": []
   },
   {
@@ -866,7 +1018,7 @@
     "selection_reason": "Provider classified impact as major.",
     "explanation_note": "Automated detailed explanation unavailable: this entry uses feed evidence only. General lessons are study prompts, not findings about this incident.",
     "first_seen": "2026-12-02T08:49:43Z",
-    "last_seen": "2026-12-15T08:46:52Z",
+    "last_seen": "2026-12-16T08:41:39Z",
     "revisions": [
       {
         "source_updated_at": "2026-12-01T23:12:41Z",
@@ -1446,7 +1598,7 @@
     "selection_reason": "Provider classified impact as critical.",
     "explanation_note": "Automated detailed explanation unavailable: this entry uses feed evidence only. General lessons are study prompts, not findings about this incident.",
     "first_seen": "2026-11-26T08:42:18Z",
-    "last_seen": "2026-12-15T08:46:52Z",
+    "last_seen": "2026-12-16T08:41:39Z",
     "revisions": [
       {
         "source_updated_at": "2026-11-25T16:52:16Z",
@@ -1518,7 +1670,7 @@
     "selection_reason": "Provider classified impact as critical.",
     "explanation_note": "Automated detailed explanation unavailable: this entry uses feed evidence only. General lessons are study prompts, not findings about this incident.",
     "first_seen": "2026-11-25T08:41:59Z",
-    "last_seen": "2026-12-15T08:46:52Z",
+    "last_seen": "2026-12-16T08:41:39Z",
     "revisions": [
       {
         "source_updated_at": "2026-11-25T01:15:18Z",
@@ -1990,7 +2142,7 @@
     "selection_reason": "Provider classified impact as major.",
     "explanation_note": "Automated detailed explanation unavailable: this entry uses feed evidence only. General lessons are study prompts, not findings about this incident.",
     "first_seen": "2026-11-17T08:31:04Z",
-    "last_seen": "2026-12-15T08:46:52Z",
+    "last_seen": "2026-12-16T08:41:39Z",
     "revisions": [
       {
         "source_updated_at": "2026-11-13T18:29:31Z",
@@ -2154,7 +2306,7 @@
     "selection_reason": "Provider classified impact as critical.",
     "explanation_note": "Automated detailed explanation unavailable: this entry uses feed evidence only. General lessons are study prompts, not findings about this incident.",
     "first_seen": "2026-11-17T08:31:04Z",
-    "last_seen": "2026-12-15T08:46:52Z",
+    "last_seen": "2026-12-16T08:41:39Z",
     "revisions": [
       {
         "source_updated_at": "2026-11-11T21:21:39Z",
@@ -2230,7 +2382,7 @@
     "selection_reason": "Provider classified impact as critical.",
     "explanation_note": "Automated detailed explanation unavailable: this entry uses feed evidence only. General lessons are study prompts, not findings about this incident.",
     "first_seen": "2026-11-17T08:31:04Z",
-    "last_seen": "2026-12-15T08:46:52Z",
+    "last_seen": "2026-12-16T08:41:39Z",
     "revisions": []
   },
   {
@@ -2280,7 +2432,7 @@
     "selection_reason": "Provider classified impact as major.",
     "explanation_note": "Automated detailed explanation unavailable: this entry uses feed evidence only. General lessons are study prompts, not findings about this incident.",
     "first_seen": "2026-11-17T08:31:04Z",
-    "last_seen": "2026-12-15T08:46:52Z",
+    "last_seen": "2026-12-16T08:41:39Z",
     "revisions": [
       {
         "source_updated_at": "2026-11-10T00:05:52Z",
@@ -2356,7 +2508,7 @@
     "selection_reason": "Provider classified impact as critical.",
     "explanation_note": "Automated detailed explanation unavailable: this entry uses feed evidence only. General lessons are study prompts, not findings about this incident.",
     "first_seen": "2026-11-17T08:31:04Z",
-    "last_seen": "2026-12-15T08:46:52Z",
+    "last_seen": "2026-12-16T08:41:39Z",
     "revisions": []
   },
   {
@@ -2406,7 +2558,7 @@
     "selection_reason": "Provider classified impact as major.",
     "explanation_note": "Automated detailed explanation unavailable: this entry uses feed evidence only. General lessons are study prompts, not findings about this incident.",
     "first_seen": "2026-11-17T08:31:04Z",
-    "last_seen": "2026-12-15T08:46:52Z",
+    "last_seen": "2026-12-16T08:41:39Z",
     "revisions": []
   },
   {
@@ -2456,7 +2608,7 @@
     "selection_reason": "Provider classified impact as major.",
     "explanation_note": "Automated detailed explanation unavailable: this entry uses feed evidence only. General lessons are study prompts, not findings about this incident.",
     "first_seen": "2026-11-17T08:31:04Z",
-    "last_seen": "2026-12-15T08:46:52Z",
+    "last_seen": "2026-12-16T08:41:39Z",
     "revisions": []
   },
   {
@@ -2506,7 +2658,7 @@
     "selection_reason": "Provider classified impact as major.",
     "explanation_note": "Automated detailed explanation unavailable: this entry uses feed evidence only. General lessons are study prompts, not findings about this incident.",
     "first_seen": "2026-11-17T08:31:04Z",
-    "last_seen": "2026-12-15T08:46:52Z",
+    "last_seen": "2026-12-16T08:41:39Z",
     "revisions": []
   },
   {
@@ -2556,7 +2708,7 @@
     "selection_reason": "Provider classified impact as major.",
     "explanation_note": "Automated detailed explanation unavailable: this entry uses feed evidence only. General lessons are study prompts, not findings about this incident.",
     "first_seen": "2026-11-17T08:31:04Z",
-    "last_seen": "2026-12-15T08:46:52Z",
+    "last_seen": "2026-12-16T08:41:39Z",
     "revisions": []
   },
   {
@@ -2606,7 +2758,7 @@
     "selection_reason": "Provider classified impact as major.",
     "explanation_note": "Automated detailed explanation unavailable: this entry uses feed evidence only. General lessons are study prompts, not findings about this incident.",
     "first_seen": "2026-11-17T08:31:04Z",
-    "last_seen": "2026-12-15T08:46:52Z",
+    "last_seen": "2026-12-16T08:41:39Z",
     "revisions": []
   },
   {
@@ -2656,7 +2808,7 @@
     "selection_reason": "Provider classified impact as critical.",
     "explanation_note": "Automated detailed explanation unavailable: this entry uses feed evidence only. General lessons are study prompts, not findings about this incident.",
     "first_seen": "2026-11-17T08:31:04Z",
-    "last_seen": "2026-12-15T08:46:52Z",
+    "last_seen": "2026-12-16T08:41:39Z",
     "revisions": [
       {
         "source_updated_at": "2026-10-30T15:02:51Z",
@@ -2732,7 +2884,7 @@
     "selection_reason": "Provider classified impact as critical.",
     "explanation_note": "Automated detailed explanation unavailable: this entry uses feed evidence only. General lessons are study prompts, not findings about this incident.",
     "first_seen": "2026-11-17T08:31:04Z",
-    "last_seen": "2026-12-15T08:46:52Z",
+    "last_seen": "2026-12-16T08:41:39Z",
     "revisions": []
   },
   {
