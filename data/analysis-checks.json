@@ -1,53 +1,53 @@
 {
-  "checked_at": "2026-12-24T08:41:30Z",
+  "checked_at": "2026-12-25T08:41:46Z",
   "sources": {
     "https://blog.cloudflare.com/details-of-the-cloudflare-outage-on-july-2-2019/": {
-      "checked_at": "2026-12-24T08:41:30Z",
+      "checked_at": "2026-12-25T08:41:46Z",
       "status": "ok",
       "sha256": "04c5f40d61193ecf79157bbacf07242b5e157a6f2d44646c9f1f19718e40fb02"
     },
     "https://blog.lastpass.com/posts/security-incident-update-recommended-actions": {
-      "checked_at": "2026-12-24T08:41:30Z",
+      "checked_at": "2026-12-25T08:41:46Z",
       "status": "ok",
       "sha256": "702a8b28963a0dba0486d68f0ec62d7090ad4fd0c8d9b1f5840293d00dcea2ef"
     },
     "https://fireworks.ai/security-bulletins": {
-      "checked_at": "2026-12-24T08:41:30Z",
+      "checked_at": "2026-12-25T08:41:46Z",
       "status": "ok",
       "sha256": "2d56eb160408acf4a761898edab21c0acd9ad3c08c8851c722e5b0c0858ebaf2"
     },
     "https://github.blog/news-insights/company-news/oct21-post-incident-analysis/": {
-      "checked_at": "2026-12-24T08:41:30Z",
+      "checked_at": "2026-12-25T08:41:46Z",
       "status": "error",
       "error": "OSError: ValueError: Article URL is not an allowlisted public article path"
     },
     "https://thehackernews.com/2026/11/fbi-says-north-korean-hackers-stole.html": {
-      "checked_at": "2026-12-24T08:41:30Z",
+      "checked_at": "2026-12-25T08:41:46Z",
       "status": "ok",
       "sha256": "dc1947f57ad3f8357826e79fc762889c4557f811bf0cb50f5836a2f8b154b4a8"
     },
     "https://www.bleepingcomputer.com/news/microsoft/microsoft-says-months-old-bug-caused-global-microsoft-365-outage/": {
-      "checked_at": "2026-12-24T08:41:30Z",
+      "checked_at": "2026-12-25T08:41:46Z",
       "status": "ok",
-      "sha256": "b7f3835ce68c0efd1317537f7cc05108992d5fedb41e5c91f12f5a5f8336c409"
+      "sha256": "d8305f2e45a6acd9747aeee0c5454832dce4d438f38e5c83e11eccffa668d869"
     },
     "https://www.bleepingcomputer.com/news/security/barracuda-links-cloud-breach-to-artex-ai-powered-cyberattack/": {
-      "checked_at": "2026-12-24T08:41:30Z",
+      "checked_at": "2026-12-25T08:41:46Z",
       "status": "ok",
       "sha256": "8ebee1b0569e03f2dcdefce3c64d7703276fe1ddf7cabef51753b013c2027f7e"
     },
     "https://www.bleepingcomputer.com/news/security/fandango-says-hackers-stole-payment-card-details-from-checkout-pages/": {
-      "checked_at": "2026-12-24T08:41:30Z",
+      "checked_at": "2026-12-25T08:41:46Z",
       "status": "ok",
-      "sha256": "6f52c128d09db3b7c0b4ec897c3f6e303468ab862b61e3d20a5f380c40516950"
+      "sha256": "7e5f791c469415816889b60273a89548f31ef9f25397db9a7c3f480d7e7eea0f"
     },
     "https://www.bleepingcomputer.com/news/security/optimizely-supply-chain-attack-delivers-malware-to-cnn-fox-news-bbc-salesforce-sites/": {
-      "checked_at": "2026-12-24T08:41:30Z",
+      "checked_at": "2026-12-25T08:41:46Z",
       "status": "ok",
       "sha256": "8daad6139ec9ed4478dfbd7b2a2ccb202482b7df157564d8ed4fb91f7713b879"
     },
     "https://www.notion.com/en-gb/security/advisories/security-incident-involving-a-third-party-ai-vendor": {
-      "checked_at": "2026-12-24T08:41:30Z",
+      "checked_at": "2026-12-25T08:41:46Z",
       "status": "ok",
       "sha256": "b865c61727fd278882d7798287951dd54793b7afac75b46eff30a1fe59a4b020"
     }
