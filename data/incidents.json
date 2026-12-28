@@ -1,5 +1,81 @@
 [
   {
+    "id": "report:38569d1f2dc8e07e280a",
+    "title": "Vodafone data breach exposes banking details of some UK customers",
+    "url": "https://www.bleepingcomputer.com/news/security/vodafone-data-breach-exposes-banking-details-of-some-uk-customers/",
+    "source_id": "bleepingcomputer",
+    "source_name": "BleepingComputer",
+    "type": "security",
+    "cause": "unknown",
+    "historical": false,
+    "incident_date": null,
+    "published_at": "2026-12-27T16:40:59Z",
+    "source_updated_at": null,
+    "status": "reported",
+    "summary": "Selected reporting from BleepingComputer: Vodafone data breach exposes banking details of some UK customers.",
+    "impact": "The full scope is not independently established here. See the attributed feed extract and original report.",
+    "response": "Recovery or containment is not established by this feed extract. Consult the original report for updates.",
+    "what_happened": "BleepingComputer published this selected report. The attributed extracts below are the available evidence, not an independently verified investigation.",
+    "known_cause": "Not yet known in this library. A cause is not inferred from a headline or keyword. Check the linked source for confirmed findings.",
+    "lessons": [
+      "Map access to sensitive data, including backups and integration tokens. Minimize privileges and make unusual access observable.",
+      "Prepare a containment and credential-rotation checklist. A report of theft alone does not establish how access was obtained."
+    ],
+    "questions": [
+      "What evidence would confirm the scope of access rather than just the initial alert?",
+      "Which credentials and downstream systems would your containment plan need to examine?"
+    ],
+    "evidence": [
+      {
+        "at": "2026-12-27T16:40:59Z",
+        "text": "Vodafone has confirmed a data breach affecting fewer than 25,000 UK customers, potentially exposing personal information, bank account details, and partial payment card information. [...]"
+      }
+    ],
+    "selection_reason": "Event headline plus a significant-impact keyword; automated candidate selection, not a verified severity rating.",
+    "explanation_note": "Automated detailed explanation unavailable: this entry uses feed evidence only. General lessons are study prompts, not findings about this incident.",
+    "first_seen": "2026-12-28T08:41:34Z",
+    "last_seen": "2026-12-28T08:41:34Z",
+    "revisions": []
+  },
+  {
+    "id": "report:f3a6a4f5a1c8a7d8f4f8",
+    "title": "Rogers warns of data breach impacting internet and TV customers",
+    "url": "https://www.bleepingcomputer.com/news/security/rogers-warns-of-data-breach-impacting-internet-and-tv-customers/",
+    "source_id": "bleepingcomputer",
+    "source_name": "BleepingComputer",
+    "type": "security",
+    "cause": "unknown",
+    "historical": false,
+    "incident_date": null,
+    "published_at": "2026-12-27T15:37:46Z",
+    "source_updated_at": null,
+    "status": "reported",
+    "summary": "Selected reporting from BleepingComputer: Rogers warns of data breach impacting internet and TV customers.",
+    "impact": "The full scope is not independently established here. See the attributed feed extract and original report.",
+    "response": "Recovery or containment is not established by this feed extract. Consult the original report for updates.",
+    "what_happened": "BleepingComputer published this selected report. The attributed extracts below are the available evidence, not an independently verified investigation.",
+    "known_cause": "Not yet known in this library. A cause is not inferred from a headline or keyword. Check the linked source for confirmed findings.",
+    "lessons": [
+      "Map access to sensitive data, including backups and integration tokens. Minimize privileges and make unusual access observable.",
+      "Prepare a containment and credential-rotation checklist. A report of theft alone does not establish how access was obtained."
+    ],
+    "questions": [
+      "What evidence would confirm the scope of access rather than just the initial alert?",
+      "Which credentials and downstream systems would your containment plan need to examine?"
+    ],
+    "evidence": [
+      {
+        "at": "2026-12-27T15:37:46Z",
+        "text": "Canadian telecommunications giant Rogers Communications is warning customers of a data breach after attackers gained access to an internal system containing customer information. [...]"
+      }
+    ],
+    "selection_reason": "Event headline plus a significant-impact keyword; automated candidate selection, not a verified severity rating.",
+    "explanation_note": "Automated detailed explanation unavailable: this entry uses feed evidence only. General lessons are study prompts, not findings about this incident.",
+    "first_seen": "2026-12-28T08:41:34Z",
+    "last_seen": "2026-12-28T08:41:34Z",
+    "revisions": []
+  },
+  {
     "id": "report:e2f7fc1710f01712751d",
     "title": "Nexi Breach Exposes Card Data From About 42,000 Transactions, Including Some CVVs",
     "url": "https://thehackernews.com/2026/12/nexi-breach-exposes-card-data-from.html",
@@ -34,7 +110,7 @@
     "selection_reason": "Event headline plus a significant-impact keyword; automated candidate selection, not a verified severity rating.",
     "explanation_note": "Automated detailed explanation unavailable: this entry uses feed evidence only. General lessons are study prompts, not findings about this incident.",
     "first_seen": "2026-12-27T08:41:38Z",
-    "last_seen": "2026-12-27T08:41:38Z",
+    "last_seen": "2026-12-28T08:41:34Z",
     "revisions": []
   },
   {
@@ -72,7 +148,7 @@
     "selection_reason": "Event headline plus a significant-impact keyword; automated candidate selection, not a verified severity rating.",
     "explanation_note": "Automated detailed explanation unavailable: this entry uses feed evidence only. General lessons are study prompts, not findings about this incident.",
     "first_seen": "2026-12-25T08:41:43Z",
-    "last_seen": "2026-12-27T08:41:38Z",
+    "last_seen": "2026-12-28T08:41:34Z",
     "revisions": []
   },
   {
@@ -110,7 +186,7 @@
     "selection_reason": "Event headline plus a significant-impact keyword; automated candidate selection, not a verified severity rating.",
     "explanation_note": "Automated detailed explanation unavailable: this entry uses feed evidence only. General lessons are study prompts, not findings about this incident.",
     "first_seen": "2026-12-25T08:41:43Z",
-    "last_seen": "2026-12-27T08:41:38Z",
+    "last_seen": "2026-12-28T08:41:34Z",
     "revisions": []
   },
   {
@@ -148,7 +224,7 @@
     "selection_reason": "Event headline plus a significant-impact keyword; automated candidate selection, not a verified severity rating.",
     "explanation_note": "Automated detailed explanation unavailable: this entry uses feed evidence only. General lessons are study prompts, not findings about this incident.",
     "first_seen": "2026-12-24T08:41:27Z",
-    "last_seen": "2026-12-27T08:41:38Z",
+    "last_seen": "2026-12-28T08:41:34Z",
     "revisions": []
   },
   {
@@ -312,7 +388,7 @@
     "selection_reason": "Provider classified impact as critical.",
     "explanation_note": "Automated detailed explanation unavailable: this entry uses feed evidence only. General lessons are study prompts, not findings about this incident.",
     "first_seen": "2026-12-23T08:41:04Z",
-    "last_seen": "2026-12-27T08:41:38Z",
+    "last_seen": "2026-12-28T08:41:34Z",
     "revisions": []
   },
   {
@@ -818,7 +894,7 @@
     "selection_reason": "Provider classified impact as critical.",
     "explanation_note": "Automated detailed explanation unavailable: this entry uses feed evidence only. General lessons are study prompts, not findings about this incident.",
     "first_seen": "2026-12-11T08:45:09Z",
-    "last_seen": "2026-12-27T08:41:38Z",
+    "last_seen": "2026-12-28T08:41:34Z",
     "revisions": [
       {
         "source_updated_at": "2026-12-10T17:32:26Z",
@@ -1008,7 +1084,7 @@
     "selection_reason": "Provider classified impact as critical.",
     "explanation_note": "Automated detailed explanation unavailable: this entry uses feed evidence only. General lessons are study prompts, not findings about this incident.",
     "first_seen": "2026-12-08T08:41:37Z",
-    "last_seen": "2026-12-27T08:41:38Z",
+    "last_seen": "2026-12-28T08:41:34Z",
     "revisions": [
       {
         "source_updated_at": "2026-12-07T20:09:21Z",
@@ -1212,7 +1288,7 @@
     "selection_reason": "Provider classified impact as critical.",
     "explanation_note": "Automated detailed explanation unavailable: this entry uses feed evidence only. General lessons are study prompts, not findings about this incident.",
     "first_seen": "2026-12-04T08:41:37Z",
-    "last_seen": "2026-12-27T08:41:38Z",
+    "last_seen": "2026-12-28T08:41:34Z",
     "revisions": [
       {
         "source_updated_at": "2026-12-03T11:57:59Z",
@@ -1402,7 +1478,7 @@
     "selection_reason": "Provider classified impact as critical.",
     "explanation_note": "Automated detailed explanation unavailable: this entry uses feed evidence only. General lessons are study prompts, not findings about this incident.",
     "first_seen": "2026-12-03T08:50:34Z",
-    "last_seen": "2026-12-27T08:41:38Z",
+    "last_seen": "2026-12-28T08:41:34Z",
     "revisions": [
       {
         "source_updated_at": "2026-12-02T20:51:24Z",
@@ -1524,7 +1600,7 @@
     "selection_reason": "Provider classified impact as major.",
     "explanation_note": "Automated detailed explanation unavailable: this entry uses feed evidence only. General lessons are study prompts, not findings about this incident.",
     "first_seen": "2026-12-02T08:49:43Z",
-    "last_seen": "2026-12-27T08:41:38Z",
+    "last_seen": "2026-12-28T08:41:34Z",
     "revisions": [
       {
         "source_updated_at": "2026-12-01T23:12:41Z",
@@ -2104,7 +2180,7 @@
     "selection_reason": "Provider classified impact as critical.",
     "explanation_note": "Automated detailed explanation unavailable: this entry uses feed evidence only. General lessons are study prompts, not findings about this incident.",
     "first_seen": "2026-11-26T08:42:18Z",
-    "last_seen": "2026-12-27T08:41:38Z",
+    "last_seen": "2026-12-28T08:41:34Z",
     "revisions": [
       {
         "source_updated_at": "2026-11-25T16:52:16Z",
@@ -2176,7 +2252,7 @@
     "selection_reason": "Provider classified impact as critical.",
     "explanation_note": "Automated detailed explanation unavailable: this entry uses feed evidence only. General lessons are study prompts, not findings about this incident.",
     "first_seen": "2026-11-25T08:41:59Z",
-    "last_seen": "2026-12-27T08:41:38Z",
+    "last_seen": "2026-12-28T08:41:34Z",
     "revisions": [
       {
         "source_updated_at": "2026-11-25T01:15:18Z",
@@ -2648,7 +2724,7 @@
     "selection_reason": "Provider classified impact as major.",
     "explanation_note": "Automated detailed explanation unavailable: this entry uses feed evidence only. General lessons are study prompts, not findings about this incident.",
     "first_seen": "2026-11-17T08:31:04Z",
-    "last_seen": "2026-12-27T08:41:38Z",
+    "last_seen": "2026-12-28T08:41:34Z",
     "revisions": [
       {
         "source_updated_at": "2026-11-13T18:29:31Z",
@@ -2812,7 +2888,7 @@
     "selection_reason": "Provider classified impact as critical.",
     "explanation_note": "Automated detailed explanation unavailable: this entry uses feed evidence only. General lessons are study prompts, not findings about this incident.",
     "first_seen": "2026-11-17T08:31:04Z",
-    "last_seen": "2026-12-27T08:41:38Z",
+    "last_seen": "2026-12-28T08:41:34Z",
     "revisions": [
       {
         "source_updated_at": "2026-11-11T21:21:39Z",
@@ -2888,7 +2964,7 @@
     "selection_reason": "Provider classified impact as critical.",
     "explanation_note": "Automated detailed explanation unavailable: this entry uses feed evidence only. General lessons are study prompts, not findings about this incident.",
     "first_seen": "2026-11-17T08:31:04Z",
-    "last_seen": "2026-12-27T08:41:38Z",
+    "last_seen": "2026-12-28T08:41:34Z",
     "revisions": []
   },
   {
@@ -2938,7 +3014,7 @@
     "selection_reason": "Provider classified impact as major.",
     "explanation_note": "Automated detailed explanation unavailable: this entry uses feed evidence only. General lessons are study prompts, not findings about this incident.",
     "first_seen": "2026-11-17T08:31:04Z",
-    "last_seen": "2026-12-27T08:41:38Z",
+    "last_seen": "2026-12-28T08:41:34Z",
     "revisions": [
       {
         "source_updated_at": "2026-11-10T00:05:52Z",
@@ -3014,7 +3090,7 @@
     "selection_reason": "Provider classified impact as critical.",
     "explanation_note": "Automated detailed explanation unavailable: this entry uses feed evidence only. General lessons are study prompts, not findings about this incident.",
     "first_seen": "2026-11-17T08:31:04Z",
-    "last_seen": "2026-12-27T08:41:38Z",
+    "last_seen": "2026-12-28T08:41:34Z",
     "revisions": []
   },
   {
@@ -3064,7 +3140,7 @@
     "selection_reason": "Provider classified impact as major.",
     "explanation_note": "Automated detailed explanation unavailable: this entry uses feed evidence only. General lessons are study prompts, not findings about this incident.",
     "first_seen": "2026-11-17T08:31:04Z",
-    "last_seen": "2026-12-27T08:41:38Z",
+    "last_seen": "2026-12-28T08:41:34Z",
     "revisions": []
   },
   {
@@ -3114,7 +3190,7 @@
     "selection_reason": "Provider classified impact as major.",
     "explanation_note": "Automated detailed explanation unavailable: this entry uses feed evidence only. General lessons are study prompts, not findings about this incident.",
     "first_seen": "2026-11-17T08:31:04Z",
-    "last_seen": "2026-12-27T08:41:38Z",
+    "last_seen": "2026-12-28T08:41:34Z",
     "revisions": []
   },
   {
@@ -3164,7 +3240,7 @@
     "selection_reason": "Provider classified impact as major.",
     "explanation_note": "Automated detailed explanation unavailable: this entry uses feed evidence only. General lessons are study prompts, not findings about this incident.",
     "first_seen": "2026-11-17T08:31:04Z",
-    "last_seen": "2026-12-27T08:41:38Z",
+    "last_seen": "2026-12-28T08:41:34Z",
     "revisions": []
   },
   {
@@ -3214,7 +3290,7 @@
     "selection_reason": "Provider classified impact as major.",
     "explanation_note": "Automated detailed explanation unavailable: this entry uses feed evidence only. General lessons are study prompts, not findings about this incident.",
     "first_seen": "2026-11-17T08:31:04Z",
-    "last_seen": "2026-12-27T08:41:38Z",
+    "last_seen": "2026-12-28T08:41:34Z",
     "revisions": []
   },
   {
@@ -3264,7 +3340,7 @@
     "selection_reason": "Provider classified impact as major.",
     "explanation_note": "Automated detailed explanation unavailable: this entry uses feed evidence only. General lessons are study prompts, not findings about this incident.",
     "first_seen": "2026-11-17T08:31:04Z",
-    "last_seen": "2026-12-27T08:41:38Z",
+    "last_seen": "2026-12-28T08:41:34Z",
     "revisions": []
   },
   {
