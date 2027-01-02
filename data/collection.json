@@ -1,5 +1,5 @@
 {
-  "collected_at": "2027-01-01T08:41:31Z",
+  "collected_at": "2027-01-02T08:41:33Z",
   "status": "ok",
   "sources": [
     {
@@ -7,8 +7,8 @@
       "name": "GitHub Status",
       "kind": "statuspage",
       "url": "https://www.githubstatus.com/api/v2/incidents.json",
-      "checked_at": "2027-01-01T08:41:31Z",
-      "last_success": "2027-01-01T08:41:31Z",
+      "checked_at": "2027-01-02T08:41:33Z",
+      "last_success": "2027-01-02T08:41:33Z",
       "status": "ok",
       "selected": 17,
       "scanned": 50
@@ -18,8 +18,8 @@
       "name": "Cloudflare Status",
       "kind": "statuspage",
       "url": "https://www.cloudflarestatus.com/api/v2/incidents.json",
-      "checked_at": "2027-01-01T08:41:31Z",
-      "last_success": "2027-01-01T08:41:31Z",
+      "checked_at": "2027-01-02T08:41:33Z",
+      "last_success": "2027-01-02T08:41:33Z",
       "status": "ok",
       "selected": 0,
       "scanned": 50
@@ -29,8 +29,8 @@
       "name": "BleepingComputer",
       "kind": "rss",
       "url": "https://www.bleepingcomputer.com/feed/",
-      "checked_at": "2027-01-01T08:41:31Z",
-      "last_success": "2027-01-01T08:41:31Z",
+      "checked_at": "2027-01-02T08:41:33Z",
+      "last_success": "2027-01-02T08:41:33Z",
       "status": "ok",
       "selected": 1,
       "scanned": 15
@@ -40,8 +40,8 @@
       "name": "The Hacker News",
       "kind": "rss",
       "url": "https://feeds.feedburner.com/TheHackersNews",
-      "checked_at": "2027-01-01T08:41:31Z",
-      "last_success": "2027-01-01T08:41:31Z",
+      "checked_at": "2027-01-02T08:41:33Z",
+      "last_success": "2027-01-02T08:41:33Z",
       "status": "ok",
       "selected": 4,
       "scanned": 50
